@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <div>
+                <h1>Customer Support</h1>
+                <p>Customer Service Chat Simulation</p>
+            </div>
+            <span class="status">● Online</span>
+        </header>
+
+        <main class="dashboard">
+
+            <aside class="sidebar">
+                <h2>Dashboard</h2>
+
+                <div class="menu active">💬 Live Chat</div>
+                <div class="menu">👥 Customers</div>
+                <div class="menu">📋 Chat History</div>
+                <div class="menu">⚙️ Settings</div>
+            </aside>
+
+            <section class="chat-section">
+
+                <div class="chat-header">
+                    <div>
+                        <h2>Customer Conversation</h2>
+                        <p>Customer: Guest User</p>
+                    </div>
+                    <span class="online">Online</span>
+                </div>
+
+                <div class="chat-box" id="chatBox">
+                    <div class="message customer">
+                        Halo, saya ingin bertanya tentang layanan Anda.
+                    </div>
+
+                    <div class="message agent">
+                        Halo! Terima kasih telah menghubungi kami.
+                        Ada yang bisa saya bantu?
+                    </div>
+                </div>
+
+                <div class="quick-replies">
+                    <button onclick="quickReply('Baik, saya akan membantu Anda.')">
+                        Bantuan
+                    </button>
+
+                    <button onclick="quickReply('Terima kasih telah menghubungi kami.')">
+                        Terima Kasih
+                    </button>
+                </div>
+
+                <form id="chatForm" class="chat-form">
+                    <input
+                        type="text"
+                        id="messageInput"
+                        placeholder="Ketik pesan..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit">Kirim</button>
+                </form>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Created by Nurul Pratiwi | Customer Support Portfolio</p>
+        </footer>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
